@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "React Basics",
+    "description": "Introduction to React components and JSX."
+  },
+  {
+    "id": 2,
+    "name": "Tailwind CSS",
+    "description": "Utility-first CSS framework for rapid UI development."
+  },
+  {
+    "id": 3,
+    "name": "Node.js",
+    "description": "JavaScript runtime for building backend applications."
+  },
+  {
+    "id": 4,
+    "name": "HTTP Module",
+    "description": "Core Node.js module used to create web servers."
+  },
+  {
+    "id": 5,
+    "name": "File System",
+    "description": "Node.js fs module for reading and writing files."
+  },
+  {
+    "name": "Friendship",
+    "description": "You are loved more than you know",
+    "id": 6
+  },
+  {
+    "name": "chicken ",
+    "description": "chicken is very important",
+    "id": 7
+  }
+]
